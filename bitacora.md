@@ -209,3 +209,8 @@ Proyección cuadrática desde 16 000 ventas para 100 000 y un millón, respectiv
 ## MiniReto 7 · Comparar cadena y recorrido único
 
 La cadena visita n+n+m+m elementos para m coincidencias y crea tres arreglos. Como m ≤ n, el límite es 4n, tiempo O(n) y espacio O(n). El ciclo también es lineal y usa espacio constante. Para consultas individuales conviene el ciclo para evitar copias.
+
+
+## MiniReto 8 · v0.2 · Diagnóstico de rendimiento
+
+El cuello de botella es comparar pares de ventas. Registrar en memoria los clientes vistos permite decidir en cada visita si ya han comprado. Revisión de un compañero pendiente de recibir.
