@@ -204,3 +204,8 @@ Para A B A C B, A compara con B A C B, B con A C B, A con C B y C con B. Son 4+3
     16000: 1.035s
 
 Proyección cuadrática desde 16 000 ventas para 100 000 y un millón, respectivamente, 40.43 s y 4042.97 s. La distribución de clientes puede cambiar el costo.
+
+
+## MiniReto 7 · Comparar cadena y recorrido único
+
+La cadena visita n+n+m+m elementos para m coincidencias y crea tres arreglos. Como m ≤ n, el límite es 4n, tiempo O(n) y espacio O(n). El ciclo también es lineal y usa espacio constante. Para consultas individuales conviene el ciclo para evitar copias.
