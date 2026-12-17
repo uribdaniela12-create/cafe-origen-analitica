@@ -42,3 +42,11 @@ Primero, los pares crecen cuadráticamente y cada coincidencia puede exigir una 
     10000 recurrentesMap: 4.046ms
     100000 clientesRecurrentesSet: 81.832ms
     100000 recurrentesMap: 66.073ms
+
+
+## Deslizar ventanas y acercar punteros
+
+    mejorSemanaBruta: 0.116ms
+    mejorSemana: 0.066ms
+    mejorSemanaBruta: 3.644ms
+    mejorSemana: 2.734ms

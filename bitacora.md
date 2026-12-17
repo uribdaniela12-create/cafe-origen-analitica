@@ -224,3 +224,8 @@ Entrada de ventas en orden, salida sin duplicados. Vacío y A B producen [], A A
 ## MiniReto 10 · Resolver combos y frecuencias
 
 En miles, para 87 el precio 26 busca 61 y se guarda. El 42 busca 45 y se guarda. El 45 encuentra 42. Consultar antes de insertar impide elegir dos veces la misma unidad. En empates de frecuencia gana el primer producto registrado.
+
+
+## MiniReto 11 · Deslizar ventanas y acercar punteros
+
+Septiembre en miles, días 1–7 suman 3230, 2–8 suman 3210 y 3–9 suman 3090. Para 100, las sumas 18+120 y 18+95 exceden el límite. 18+79 deja 97. Siguen 26+79, 26+45, 35+45 y 42+45. El mejor par sigue siendo 18 y 79.
