@@ -5,6 +5,7 @@
 ### Diccionario de datos
 
 | Propiedad | Tipo de dato | Descripción                              |
+|---|---|---|
 | id        | Number       | Identificador único de cada venta        |
 | fecha     | String       | Fecha en que se realizó la venta         |
 | cliente   | String       | Código del cliente que realizó la compra |
@@ -23,6 +24,8 @@ Hay una venta con cantidad 0, así que no la contaré como una venta válida al 
 
 **3. Clientes repetidos:**  
 Algunos clientes aparecen varias veces, pero no es un error, porque pueden comprar en diferentes días. Por eso, conservaré todos los registros.
+
+## MiniReto 2 · Indicadores
 
 ### Pseudocódigo - Total vendido
 
@@ -184,3 +187,7 @@ De esta manera puedo comprobar que las nuevas funciones realizan los mismos cál
 El reporte permite consultar las ventas generales, los totales por ciudad, las unidades por producto y los productos que más dinero generaron.
 
 También permite consultar fechas específicas sin generar errores cuando no existen ventas.
+
+## MiniReto 5 · Contar operaciones y generar ventas
+
+Al multiplicar n por diez se esperan diez veces más visitas, salvo en primeraVenta. Para n = 100, 1000, 10000 y 100000 se obtienen n visitas al sumar y agrupar, 2n−1 operaciones al buscar el máximo (n visitas y n−1 comparaciones) y un acceso al primer registro. La razón del máximo se acerca a diez. Se cuentan accesos al arreglo y comparaciones entre importes.
