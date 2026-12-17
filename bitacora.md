@@ -191,3 +191,16 @@ También permite consultar fechas específicas sin generar errores cuando no exi
 ## MiniReto 5 · Contar operaciones y generar ventas
 
 Al multiplicar n por diez se esperan diez veces más visitas, salvo en primeraVenta. Para n = 100, 1000, 10000 y 100000 se obtienen n visitas al sumar y agrupar, 2n−1 operaciones al buscar el máximo (n visitas y n−1 comparaciones) y un acceso al primer registro. La razón del máximo se acerca a diez. Se cuentan accesos al arreglo y comparaciones entre importes.
+
+
+## MiniReto 6 · Medir clientes recurrentes
+
+Para A B A C B, A compara con B A C B, B con A C B, A con C B y C con B. Son 4+3+2+1=10 pares, n(n−1)/2 en general. Duplicar n casi cuadruplica los pares. includes revisa hasta r clientes por coincidencia, de modo que el peor caso puede ser cúbico si hay muchos recurrentes y se repite mucho el último.
+
+    1000: 6.456ms
+    2000: 17.369ms
+    4000: 67.999ms
+    8000: 282.618ms
+    16000: 1.035s
+
+Proyección cuadrática desde 16 000 ventas para 100 000 y un millón, respectivamente, 40.43 s y 4042.97 s. La distribución de clientes puede cambiar el costo.
