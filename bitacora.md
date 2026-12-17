@@ -229,3 +229,8 @@ En miles, para 87 el precio 26 busca 61 y se guarda. El 42 busca 45 y se guarda.
 ## MiniReto 11 · Deslizar ventanas y acercar punteros
 
 Septiembre en miles, días 1–7 suman 3230, 2–8 suman 3210 y 3–9 suman 3090. Para 100, las sumas 18+120 y 18+95 exceden el límite. 18+79 deja 97. Siguen 26+79, 26+45, 35+45 y 42+45. El mejor par sigue siendo 18 y 79.
+
+
+## MiniReto 12 · v1.0 · Integrar reporte de ventas
+
+Los retos 1–4 cubren exploración, indicadores, métodos y reporte. Los retos 5–8 miden visitas, pares, memoria y riesgo. Los retos 9–12 sustituyen búsquedas por índices, usan complementos, reutilizan sumas e integran el informe. En vacío se esperan cero, null o colecciones vacías. Un empate conserva la primera venta y una cantidad cero no altera los ingresos. La muestra diaria mensual es independiente de los tickets.

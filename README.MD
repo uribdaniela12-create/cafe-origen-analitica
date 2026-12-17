@@ -1,55 +1,11 @@
-# Café Origen - Analítica
+# Café Origen · Analítica v1.0
 
-Este proyecto tiene como objetivo analizar las ventas
-de Café Origen utilizando JavaScript.
+Desde la raíz, con Node.js 22 y sin dependencias, ejecuta `node src/reporte.js` para las 12 ventas o `node src/reporte.js 100000` para datos aleatorios.
 
-## Tecnologías
-- JavaScript
-- Node.js
+El reporte muestra cuánto se vendió, qué ciudades y productos aportaron más, cuántos clientes volvieron (con hasta diez ejemplos), quién recibe el cupón y qué combo suma $87.000. La mejor semana usa la serie mensual de septiembre en miles de pesos.
 
-## Funcionalidades
-- Almacenar las ventas en un arreglo de objetos.
-- Consultar la información de las ventas.
-- Mostrar los registros en una tabla.
+- v0.1 · src/datos.js y analitica.js contienen los registros y cálculos básicos. Ejecuta `node src/pruebas.js`.
+- v0.2 · Ejecuta desde src los archivos medir.js, recurrentes.js y ciudad.js con Node para estudiar operaciones y costos.
+- v1.0 · indices.js, catalogo.js y tiempo.js prueban frecuencias, combos y ventanas. informe.js integra los resultados. Ejecuta `node src/comparar.js` desde la raíz para repetir la comparación.
 
-## Cómo ejecutar
-1. Abrir el proyecto en VS Code.
-2. Abrir la terminal.
-3. Ejecutar: node src/explorar.js
-
-# Café Origen - Analítica v0.1
-
-## Descripción
-
-Este proyecto permite analizar las ventas de Café Origen utilizando JavaScript.
-
-El programa trabaja con un arreglo de objetos y utiliza funciones, ciclos y métodos de arreglos para calcular diferentes indicadores.
-
-## Tecnologías
-
-- JavaScript
-- Node.js
-- Git y GitHub
-
-## Funcionalidades
-
-- Calcular el dinero total vendido.
-- Obtener las unidades vendidas.
-- Identificar la venta de mayor valor.
-- Calcular el ticket promedio.
-- Consultar ventas por ciudad.
-- Agrupar las unidades por producto.
-- Mostrar los tres productos que más dinero generaron.
-- Consultar las ventas de una fecha específica.
-
-## Cómo ejecutar
-
-1. Abrir el proyecto en VS Code.
-2. Abrir la terminal dentro de la carpeta del proyecto.
-3. Ejecutar el siguiente comando:
-
-`node src/reporte.js`
-
-## Versión
-
-v0.1 - Primera versión del motor de analítica de Café Origen.
+Consulta [la bitácora](bitacora.md) y [las mediciones](RENDIMIENTO.md).

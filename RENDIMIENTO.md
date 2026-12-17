@@ -50,3 +50,33 @@ Primero, los pares crecen cuadráticamente y cada coincidencia puede exigir una 
     mejorSemana: 0.066ms
     mejorSemanaBruta: 3.644ms
     mejorSemana: 2.734ms
+
+
+## v1.0 · Integrar reporte de ventas
+
+    10000 base 3.101 ms
+    10000 informe 7.932 ms
+    100000 base 30.866 ms
+    100000 informe 82.207 ms
+
+La comparación usa la mediana de cinco ejecuciones tras calentar el motor, con los mismos datos y sin impresión. Base calcula los indicadores de v0.1 e informe añade análisis. El beneficio de los índices se mide por separado frente al doble ciclo. Para un millón, la estimación lineal en ms corresponde a diez veces cada tiempo de 100000, con catálogo fijo.
+
+Función | Tiempo esperado | Espacio | Estrategia
+---|---|---|---
+clientesRecurrentesSet, comprasPorCliente, recurrentesMap, primerClienteUnico | O(n) | O(n) | indexar clientes
+comboBruto / comboRegalo | O(p²) / O(p) | O(1) / O(p) | pares o complementos
+productoEstrellaPorCiudad | O(n) | O(n) | contar combinaciones observadas
+mejorSemanaBruta / mejorSemana | O(nk) / O(n) | O(1) | recalcular k días o actualizar la suma
+parMasCercano | O(p log p) | O(p) | ordenar copia y recorrer con dos punteros
+generarVentas, base e informe | O(n) para catálogo fijo | O(n) como cota superior | generación, filtros y agrupaciones
+
+
+## Lectura de los resultados
+
+En una ejecución adicional con 100.000 ventas aleatorias, el doble ciclo tomó 74,567 s. La muestra con Set tardó 81,832 ms en otra ejecución del mismo tamaño. Las muestras no son idénticas. Para 10.000 ventas sobre los mismos registros, el costo bajó de 411,829 a 1,823 ms con Set. El informe completo incorpora más cálculos que el básico. La proyección para un millón de ventas es 309 ms para base y 822 ms para informe si se mantiene el crecimiento lineal.
+
+| Ventas | Pares | Set | Map |
+|---|---:|---:|---:|
+| 1000 | 3,985 ms | 0,204 ms | 0,247 ms |
+| 10000 | 411,829 ms | 1,823 ms | 4,046 ms |
+| 100000 | 74567 ms | 81,832 ms | 66,073 ms |
