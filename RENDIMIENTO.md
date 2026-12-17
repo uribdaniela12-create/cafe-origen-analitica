@@ -30,3 +30,15 @@ clientesRecurrentes | O(n²) pares | O(n) | includes añade búsquedas | 4999500
 ## Riesgos y plan
 
 Primero, los pares crecen cuadráticamente y cada coincidencia puede exigir una búsqueda lineal adicional. Sustituirlos por claves de cliente. Después, vigilar el ordenamiento si crece el catálogo y los arreglos intermedios por su consumo de memoria. Las sumas simples solo mantienen acumuladores. Con datos comparables, multiplicar por 100 los tiempos lineales de diez mil ventas y por 10000 el de pares da una estimación para un millón. Las mediciones de pares y su proyección están en la bitácora.
+
+
+## Indexar clientes con Set y Map
+
+    1000 clientesRecurrentes: 3.985ms
+    1000 clientesRecurrentesSet: 0.204ms
+    1000 recurrentesMap: 0.247ms
+    10000 clientesRecurrentes: 411.829ms
+    10000 clientesRecurrentesSet: 1.823ms
+    10000 recurrentesMap: 4.046ms
+    100000 clientesRecurrentesSet: 81.832ms
+    100000 recurrentesMap: 66.073ms

@@ -214,3 +214,8 @@ La cadena visita n+n+m+m elementos para m coincidencias y crea tres arreglos. Co
 ## MiniReto 8 · v0.2 · Diagnóstico de rendimiento
 
 El cuello de botella es comparar pares de ventas. Registrar en memoria los clientes vistos permite decidir en cada visita si ya han comprado. Revisión de un compañero pendiente de recibir.
+
+
+## MiniReto 9 · Indexar clientes con Set y Map
+
+Entrada de ventas en orden, salida sin duplicados. Vacío y A B producen [], A A A produce [A]. Los pares repiten búsquedas. Set registra vistos y repetidos, Map conserva además la frecuencia. Ambos usan O(u) de memoria para u clientes distintos y reducen el tiempo esperado a O(n).
