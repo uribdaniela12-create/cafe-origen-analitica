@@ -219,3 +219,8 @@ El cuello de botella es comparar pares de ventas. Registrar en memoria los clien
 ## MiniReto 9 · Indexar clientes con Set y Map
 
 Entrada de ventas en orden, salida sin duplicados. Vacío y A B producen [], A A A produce [A]. Los pares repiten búsquedas. Set registra vistos y repetidos, Map conserva además la frecuencia. Ambos usan O(u) de memoria para u clientes distintos y reducen el tiempo esperado a O(n).
+
+
+## MiniReto 10 · Resolver combos y frecuencias
+
+En miles, para 87 el precio 26 busca 61 y se guarda. El 42 busca 45 y se guarda. El 45 encuentra 42. Consultar antes de insertar impide elegir dos veces la misma unidad. En empates de frecuencia gana el primer producto registrado.
